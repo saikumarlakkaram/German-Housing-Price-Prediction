@@ -1,0 +1,3 @@
+Method,Mean_MAE,Mean_RMSE,Mean_MAPE,Evaluated_Series
+Exponential Smoothing,252.36,281.81,6.9,46
+Seasonal Naive,232.07,284.15,6.66,46
